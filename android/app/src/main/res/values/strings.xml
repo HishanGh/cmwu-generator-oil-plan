@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">المولدات - خطة الزيوت</string>
+    <string name="title_activity_main">المولدات - خطة الزيوت</string>
+    <string name="package_name">ps.cmwu.generatoroil</string>
+    <string name="custom_url_scheme">ps.cmwu.generatoroil</string>
+</resources>

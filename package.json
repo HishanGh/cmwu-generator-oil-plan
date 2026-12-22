@@ -1,0 +1,19 @@
+{
+  "name": "cmwu-generator-oil-plan",
+  "version": "1.0.0",
+  "private": true,
+  "description": "فريق صيانة المولدات - مصلحة مياه بلديات الساحل",
+  "scripts": {
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.0",
+    "@capacitor/core": "^8.0.0",
+    "@capacitor/filesystem": "^8.0.0",
+    "@capacitor/share": "^8.0.0",
+    "@capacitor/geolocation": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.0.0"
+  }
+}

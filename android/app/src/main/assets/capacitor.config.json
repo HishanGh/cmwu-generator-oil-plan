@@ -1,0 +1,9 @@
+{
+	"appId": "ps.cmwu.generatoroil",
+	"appName": "فريق صيانة المولدات",
+	"webDir": "www",
+	"android": {
+		"allowMixedContent": false
+	},
+	"backgroundColor": "#0B3350"
+}
